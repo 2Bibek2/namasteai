@@ -1,0 +1,58 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Build / distribution
+build/
+dist/
+out/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# Node / frontend
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+.next/
+out/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Local data
+data/
+*.sqlite3
+*.db
